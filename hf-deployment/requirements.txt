@@ -1,0 +1,15 @@
+torch
+torchvision
+transformers
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+numpy
+opencv-python-headless
+opencv-contrib-python-headless
+pymatting
+aiofiles
+gradio>=4.0.0
+httpx
+

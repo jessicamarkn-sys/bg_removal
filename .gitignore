@@ -1,0 +1,50 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Env / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Local outputs
+out_*.png
+
+node_modules/
+.next/
+.vercel
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.env.local
+.env.production.local
+.DS_Store
+*.log
+backend/uploads/
+backend/results/
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+.vscode/
+.idea/
